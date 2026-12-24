@@ -1,3 +1,4 @@
+Copyright 2026 Oakley "Yan-Gyan" Huang Suchen
 Copyright 2020-2024 LXGW (https://github.com/lxgw/kose-font)
 Copyright 2014 Nozomi Seto (https://ja.osdn.net/projects/setofont/)
 
