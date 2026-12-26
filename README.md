@@ -10,3 +10,10 @@
 # 鸣谢
 * LXGW - 小赖字体制作者
 * 濑户Nozomi - 小赖字体之上游字体「濑户字体」制作者
+
+# 署名
+以下是两个可参考的署名格式：
+* 中文
+`小赖等宽《形影伤红》修改版 - LXGW、瀬戸のぞみ、Oakley "Yan-Gyan" Huang Suchen`
+* 英文
+* `XiaolaiMono Unfriendly Friend Edition - LXGW, Nozomi Seto, Oakley "Yan-Gyan" Huang Suchen`
